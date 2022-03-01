@@ -14,7 +14,7 @@ Right click on the element, and choose `Inspect`
 
 ![image](https://user-images.githubusercontent.com/51594799/156096657-aed6c9eb-1982-4815-ab9f-611e60cac2e8.png)
 
-The **Create new page** element is actually a `h1` tag in html, and on the right side, we observed it CSS. To achieve our objective, we can modify these CSS
+The **Create new page** element is actually a `h1` tag in html, and on the right side, we observed its CSS. To achieve our objective, we can modify these CSS
 
 ![image](https://user-images.githubusercontent.com/51594799/156096910-bb74bdc5-0a27-4a9f-a2ad-40f3b4367e65.png)
 
