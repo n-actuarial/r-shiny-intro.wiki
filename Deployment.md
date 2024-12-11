@@ -1,4 +1,4 @@
-## Tips for deploying Shiny apps
+# Tips for deploying Shiny apps
 
 1. Be mindful of your apps directory and file format  
 For standalone app/script, you should either put the code in
